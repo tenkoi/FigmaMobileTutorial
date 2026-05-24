@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FigmaFlow — Mobile UI/UX Tutorials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">✦</span>
+        FigmaFlow
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#tutorials">Tutorials</a>
+        <a href="#tutorials" class="nav-cta">Start Learning</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#tutorials" onclick="closeMobile()">Tutorials</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Curated 2025 &amp; 2026 Tutorials</div>
+      <h1 class="hero-title">
+        Design Better<br/>
+        <span class="gradient-text">Mobile Apps</span><br/>
+        with Figma
+      </h1>
+      <p class="hero-sub">
+        Hand-picked YouTube tutorials that teach real mobile UI&nbsp;&amp;&nbsp;UX design.
+        From zero to advanced — structured by skill level.
+      </p>
+      <div class="hero-actions">
+        <a href="#tutorials" class="btn-primary">Browse Tutorials</a>
+        <a href="#about" class="btn-ghost">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">10</span><span class="stat-label">Tutorials</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Skill Levels</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">2026</span><span class="stat-label">Up to Date</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="ph-bar"></div>
+          <div class="ph-card ph-c1"></div>
+          <div class="ph-row">
+            <div class="ph-chip"></div>
+            <div class="ph-chip ph-chip2"></div>
+          </div>
+          <div class="ph-card ph-c2"></div>
+          <div class="ph-card ph-c3"></div>
+          <div class="ph-nav-bar">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="phone-notch"></div>
+      </div>
+      <div class="tool-badge tb1">Auto Layout</div>
+      <div class="tool-badge tb2">Components</div>
+      <div class="tool-badge tb3">Variables</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-eyebrow">About FigmaFlow</p>
+          <h2 class="section-title">Learn mobile design<br/><span class="gradient-text">the right way</span></h2>
+          <p class="about-body">
+            FigmaFlow collects the best free YouTube tutorials focused on mobile UI&nbsp;&amp;&nbsp;UX
+            design in Figma — published in 2025 and 2026. No noise, no filler.
+            Every video is selected because it genuinely teaches something valuable.
+          </p>
+          <p class="about-body">
+            We've organised everything by skill level so you can start exactly where you are
+            and progress naturally — from your very first frame to building full design systems
+            with variables and dark mode.
+          </p>
+          <div class="about-pills">
+            <span class="pill">📱 Mobile-first</span>
+            <span class="pill">🎓 Beginner → Advanced</span>
+            <span class="pill">🆓 All free</span>
+            <span class="pill">📅 2025 &amp; 2026</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="feature-card fc1">
+            <div class="fc-icon">◈</div>
+            <h3>Curated Content</h3>
+            <p>Every tutorial is hand-picked for quality and relevance to mobile design.</p>
+          </div>
+          <div class="feature-card fc2">
+            <div class="fc-icon">⬡</div>
+            <h3>Skill-based Path</h3>
+            <p>Beginner, Intermediate, and Advanced tracks so you always know what's next.</p>
+          </div>
+          <div class="feature-card fc3">
+            <div class="fc-icon">✦</div>
+            <h3>Always Current</h3>
+            <p>Only tutorials from 2025–2026 covering the latest Figma features.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TUTORIALS -->
+  <section id="tutorials">
+    <div class="section-inner">
+      <p class="section-eyebrow">Tutorial Library</p>
+      <h2 class="section-title">Start Learning <span class="gradient-text">Today</span></h2>
+      <p class="tutorials-sub">Filter by your skill level and dive in.</p>
+
+      <!-- FILTER TABS -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-level="all">All Levels</button>
+        <button class="filter-btn" data-level="beginner">
+          <span class="lvl-dot beginner-dot"></span>Beginner
+        </button>
+        <button class="filter-btn" data-level="intermediate">
+          <span class="lvl-dot intermediate-dot"></span>Intermediate
+        </button>
+        <button class="filter-btn" data-level="advanced">
+          <span class="lvl-dot advanced-dot"></span>Advanced
+        </button>
+      </div>
+
+      <!-- LEVEL SECTIONS -->
+      <div class="level-section" id="sec-beginner">
+        <div class="level-header">
+          <span class="lvl-tag beginner-tag">Beginner</span>
+          <p class="lvl-desc">New to Figma? Start here. These tutorials cover the fundamentals of Figma and mobile UI design from scratch.</p>
+        </div>
+        <div class="cards-grid" id="grid-beginner"></div>
+      </div>
+
+      <div class="level-section" id="sec-intermediate">
+        <div class="level-header">
+          <span class="lvl-tag intermediate-tag">Intermediate</span>
+          <p class="lvl-desc">You know the basics. Now learn prototyping, design systems, and building real app screens efficiently.</p>
+        </div>
+        <div class="cards-grid" id="grid-intermediate"></div>
+      </div>
+
+      <div class="level-section" id="sec-advanced">
+        <div class="level-header">
+          <span class="lvl-tag advanced-tag">Advanced</span>
+          <p class="lvl-desc">Push your Figma skills to the limit with variables, dark mode, interactive components, and pro workflows.</p>
+        </div>
+        <div class="cards-grid" id="grid-advanced"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">✦</span> FigmaFlow
+      </div>
+      <p class="footer-note">
+        All tutorials link to their original creators on YouTube.<br/>
+        FigmaFlow is an independent curation site, not affiliated with Figma Inc.
+      </p>
+      <p class="footer-copy">© 2026 FigmaFlow</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
